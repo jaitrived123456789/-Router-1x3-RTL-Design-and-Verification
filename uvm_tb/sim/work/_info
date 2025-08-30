@@ -1,0 +1,242 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dF:/vlsi_study/rtl-implementation-1x3-router-master/uvm_tb/sim
+T_opt
+!s110 1746159250
+VE=ME?90g:obd^lRnSBHNL2
+04 3 4 work top fast 0
+=1-e4aaeae2f937-68144692-1a4-38dc
+o-quiet -auto_acc_if_foreign -work work
+Z1 tCvgOpt 0
+n@_opt
+OL;O;10.7;67
+vfifo
+Z2 !s110 1746159244
+!i10b 1
+!s100 z?k@iRTG2Ze?R1MSXdQU13
+I^W0H3@G_9Yf?RQGVfNDYm1
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z4 w1641417947
+8../rtl/router_fifo.v
+F../rtl/router_fifo.v
+L0 1
+Z5 OL;L;10.7;67
+r1
+!s85 0
+31
+Z6 !s108 1746159244.000000
+Z7 !s107 ../test/vtest_lib.sv|../tb/tb.sv|../tb/scoreboard.sv|../tb/virtual_seqs.sv|../tb/virtual_sequencer.sv|../rd_agt_top/rd_agt_top.sv|../rd_agt_top/rd_agent.sv|../rd_agt_top/rd_driver.sv|../rd_agt_top/rd_seqs.sv|../rd_agt_top/rd_sequencer.sv|../rd_agt_top/rd_monitor.sv|../rd_agt_top/read_xtn.sv|../wr_agt_top/wr_seqs.sv|../wr_agt_top/wr_agt_top.sv|../wr_agt_top/wr_agent.sv|../wr_agt_top/wr_sequencer.sv|../wr_agt_top/wr_monitor.sv|../wr_agt_top/wr_driver.sv|../tb/env_config.sv|../rd_agt_top/rd_agent_config.sv|../wr_agt_top/wr_agent_config.sv|../wr_agt_top/write_xtn.sv|../tb/tb_defs.sv|C:/modeltech64_10.7/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh|C:/modeltech64_10.7/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh|C:/modeltech64_10.7/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh|C:/modeltech64_10.7/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh|C:/modeltech64_10.7/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh|C:/modeltech64_10.7/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh|C:/modeltech64_10.7/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh|C:/modeltech64_10.7/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh|C:/modeltech64_10.7/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh|C:/modeltech64_10.7/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh|C:/modeltech64_10.7/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh|C:/modeltech64_10.7/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh|../tb/top.sv|../test/test_pkg.sv|../rtl/router_top.v|../rtl/router_sync.v|../rtl/router_register.v|../rtl/router_fsm.v|../rtl/router_fifo.v|
+Z8 !s90 -work|work|../rtl/router_fifo.v|../rtl/router_fsm.v|../rtl/router_register.v|../rtl/router_sync.v|../rtl/router_top.v|+incdir+../tb|+incdir+../test|+incdir+../wr_agt_top|+incdir+../rd_agt_top|../test/test_pkg.sv|../tb/top.sv|
+!i113 0
+Z9 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z10 !s92 -work work +incdir+../tb +incdir+../test +incdir+../wr_agt_top +incdir+../rd_agt_top -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
+vfsm
+R2
+!i10b 1
+!s100 UB@6D`51G=22SSDEm80RZ2
+I]O?_LT;H<oc;<1EKmkDz70
+R3
+R0
+R4
+8../rtl/router_fsm.v
+F../rtl/router_fsm.v
+L0 1
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+R1
+vregister
+R2
+!i10b 1
+!s100 ZH2JURe_RZYTXI=BW0>]i3
+I;4hO;^XOcgV3FP?ZZ@Y4]0
+R3
+R0
+R4
+8../rtl/router_register.v
+F../rtl/router_register.v
+L0 1
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+R1
+vrouter
+R2
+!i10b 1
+!s100 6_=XK0];Th9;AZT4b<;fm1
+I?X7m^1=CV2P91mQ[Ne3`P0
+R3
+R0
+R4
+8../rtl/router_top.v
+F../rtl/router_top.v
+L0 1
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+R1
+Yrouter_if
+Z11 DXx6 sv_std 3 std 0 22 >9az<^>2ff9DAl3OFGaAf1
+R2
+!i10b 1
+!s100 z]0GWEh5?XFzA7RPXc<E_1
+I^An8]?a@Xo;m?W<^OOjLk3
+R3
+Z12 !s105 top_sv_unit
+S1
+R0
+Z13 w1746159236
+Z14 8../tb/top.sv
+Z15 F../tb/top.sv
+L0 19
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+R1
+vsync
+R2
+!i10b 1
+!s100 8b02Aan4dgbnnnFSj?Z4;1
+IoX_PQW6PGfGcg5<Vb5c=S0
+R3
+R0
+R4
+8../rtl/router_sync.v
+F../rtl/router_sync.v
+L0 1
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+R1
+Xtest_pkg
+!s115 router_if
+R11
+Z16 DXx6 mtiUvm 7 uvm_pkg 0 22 W[PIL:@PYFGVU^fan_?8b0
+R2
+!i10b 1
+!s100 jK:iPWdd?HBUf6C4G;^FL2
+I1ZFEAd8QF1QRQT41XfA3;0
+V1ZFEAd8QF1QRQT41XfA3;0
+S1
+R0
+R4
+8../test/test_pkg.sv
+F../test/test_pkg.sv
+FC:/modeltech64_10.7/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh
+FC:/modeltech64_10.7/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh
+FC:/modeltech64_10.7/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh
+FC:/modeltech64_10.7/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh
+FC:/modeltech64_10.7/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh
+FC:/modeltech64_10.7/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh
+FC:/modeltech64_10.7/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh
+FC:/modeltech64_10.7/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh
+FC:/modeltech64_10.7/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh
+FC:/modeltech64_10.7/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh
+FC:/modeltech64_10.7/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh
+FC:/modeltech64_10.7/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh
+F../tb/tb_defs.sv
+F../wr_agt_top/write_xtn.sv
+F../wr_agt_top/wr_agent_config.sv
+F../rd_agt_top/rd_agent_config.sv
+F../tb/env_config.sv
+F../wr_agt_top/wr_driver.sv
+F../wr_agt_top/wr_monitor.sv
+F../wr_agt_top/wr_sequencer.sv
+F../wr_agt_top/wr_agent.sv
+F../wr_agt_top/wr_agt_top.sv
+F../wr_agt_top/wr_seqs.sv
+F../rd_agt_top/read_xtn.sv
+F../rd_agt_top/rd_monitor.sv
+F../rd_agt_top/rd_sequencer.sv
+F../rd_agt_top/rd_seqs.sv
+F../rd_agt_top/rd_driver.sv
+F../rd_agt_top/rd_agent.sv
+F../rd_agt_top/rd_agt_top.sv
+F../tb/virtual_sequencer.sv
+F../tb/virtual_seqs.sv
+F../tb/scoreboard.sv
+F../tb/tb.sv
+F../test/vtest_lib.sv
+L0 18
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+R1
+vtop
+R11
+R16
+DXx4 work 8 test_pkg 0 22 1ZFEAd8QF1QRQT41XfA3;0
+R2
+!i10b 1
+!s100 L[`:Oocg83:kdd8C11hb82
+IRnkOQlk7SYJg<]5S9n2?O1
+R3
+R12
+S1
+R0
+R13
+R14
+R15
+L0 30
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+R1
